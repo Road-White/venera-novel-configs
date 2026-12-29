@@ -11,6 +11,17 @@
       "status": "disabled",
       "checkMode": "manual",
       "lastReviewed": "2026-12-28"
+    },
+    {
+      "key": "venera_original_demo",
+      "name": "Venera 原创小说示例",
+      "version": "1.0.0",
+      "catalogUrl": "https://raw.githubusercontent.com/Road-White/venera/b44994424fa4f62a8fcfc03de2da9d51200fb76b/examples/novel-source/books.json",
+      "format": "chapter-json",
+      "rightsUrl": "https://github.com/Road-White/venera/blob/b44994424fa4f62a8fcfc03de2da9d51200fb76b/examples/novel-source/README.md",
+      "status": "active",
+      "checkMode": "manual",
+      "lastReviewed": "2026-12-29"
     }
   ]
 }
