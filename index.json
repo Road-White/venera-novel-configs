@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "key": "project_gutenberg",
+      "name": "Project Gutenberg",
+      "version": "1.0.0",
+      "catalogUrl": "https://www.gutenberg.org/ebooks/search.opds/",
+      "format": "opds1",
+      "rightsUrl": "https://www.gutenberg.org/policy/terms_of_use",
+      "status": "disabled",
+      "checkMode": "manual",
+      "lastReviewed": "2026-12-28"
+    }
+  ]
+}
