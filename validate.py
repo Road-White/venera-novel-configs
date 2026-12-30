@@ -82,4 +82,6 @@ if __name__ == "__main__":
     raw = (root / "index.json").read_bytes()
     if len(raw) > MAX_BYTES:
         raise ValueError("Catalog exceeds 256 KiB")
-    validate(json.loads(raw.decode("utf-8")), dt.date.today())
+    from classics_check import check
+    catalog = validate(json.loads(raw.decode("utf-8")), dt.date.today())
+    check(root / "classics", catalog)
