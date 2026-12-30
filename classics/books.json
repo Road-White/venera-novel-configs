@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "books": [
+    {
+      "id": "pg25332",
+      "title": "阿Q正传（阿Ｑ正傳） · PG #25332",
+      "author": "鲁迅",
+      "chaptersUrl": "pg25332.json"
+    },
+    {
+      "id": "pg11",
+      "title": "Alice’s Adventures in Wonderland · PG #11",
+      "author": "Lewis Carroll",
+      "chaptersUrl": "pg11.json"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pg25332": {
+    "record": "https://www.gutenberg.org/ebooks/25332",
+    "rights": "Public domain in the USA.",
+    "license": "https://github.com/GITenberg/----_25332/blob/bb14b946cfc1fa12ce93f42619a848f24ffd058e/LICENSE",
+    "metadata": "https://github.com/GITenberg/----_25332/blob/bb14b946cfc1fa12ce93f42619a848f24ffd058e/metadata.yaml",
+    "readme": "https://github.com/GITenberg/----_25332/blob/bb14b946cfc1fa12ce93f42619a848f24ffd058e/README.rst",
+    "bytes": 99976,
+    "sha256": "175509eb01377c94f451e5636710618096691f0b484f9db580d68be6469afd64"
+  },
+  "pg11": {
+    "record": "https://www.gutenberg.org/ebooks/11",
+    "rights": "Public domain in the USA.",
+    "license": "https://github.com/GITenberg/Alice-s-Adventures-in-Wonderland_11/blob/7f18748e114b994d5d9454d5793581bc0b9cf9d7/LICENSE",
+    "metadata": "https://github.com/GITenberg/Alice-s-Adventures-in-Wonderland_11/blob/7f18748e114b994d5d9454d5793581bc0b9cf9d7/metadata.yaml",
+    "readme": "https://github.com/GITenberg/Alice-s-Adventures-in-Wonderland_11/blob/7f18748e114b994d5d9454d5793581bc0b9cf9d7/README.rst",
+    "bytes": 173595,
+    "sha256": "49a0b2726606e1290ac03a63978fa1dd1bd38a8d805704d98265f393533ea094"
+  }
+}
