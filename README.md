@@ -21,9 +21,15 @@ confirmation, never the complete book automatically. The first-party original Ve
 public source tested by the Android release APK end-to-end test:
 https://github.com/Road-White/venera/actions/runs/52602426886/artifacts/18180482770.
 It contains only two original chapters, not a full online bookstore. Its terms
-are in the pinned upstream example README. No third-party novel catalog is
-enabled. Importing this repository's private Raw URL requires authorization not
-implemented in the current App; download index.json locally while private.
+are in the pinned upstream example README. The independent
+[US public-domain classics catalog](classics/README.md) links two fixed
+GITenberg editions. Review local rights before use. Each book has a single
+whole-text entry with the original license. Venera asks separately before
+loading the list, the selected table of contents and the full text.
+Import https://raw.githubusercontent.com/Road-White/venera-novel-configs/main/index.json
+after merge. Preserve the catalog commit when merging. Changes to any
+edition require fresh manual review, a new metadata commit and descriptor
+pin, updated review evidence and a version bump. CI validates metadata only.
 OPDS 1 remains unsupported; active status alone never authorizes network access.
 Do not promote a source to active until its terms, rights and address have been
 actually reviewed. The Project Gutenberg entry remains disabled.
