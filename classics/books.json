@@ -12,6 +12,12 @@
       "title": "Alice’s Adventures in Wonderland · PG #11",
       "author": "Lewis Carroll",
       "chaptersUrl": "pg11.json"
+    },
+    {
+      "id": "pg25297",
+      "title": "狂人日记（狂人日記） · PG #25297",
+      "author": "鲁迅",
+      "chaptersUrl": "pg25297.json"
     }
   ]
 }

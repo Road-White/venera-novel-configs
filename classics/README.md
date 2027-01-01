@@ -17,10 +17,16 @@ and [license](https://www.gutenberg.org/license).
   173,595 bytes. [Edition metadata](https://github.com/GITenberg/Alice-s-Adventures-in-Wonderland_11/blob/7f18748e114b994d5d9454d5793581bc0b9cf9d7/metadata.yaml)
   and [repository license](https://github.com/GITenberg/Alice-s-Adventures-in-Wonderland_11/blob/7f18748e114b994d5d9454d5793581bc0b9cf9d7/LICENSE).
 
-Reviewed 2026-12-30. Both official records and pinned metadata specify public
-domain in the USA. Both repository READMEs identify the particular books as
-public domain. Checked each text's header and end notices including the full
-license with no work-specific copyright restriction found. Generic license
+* 鲁迅 / Lu Xun (1881–1936), [狂人日記 · #25297](https://www.gutenberg.org/ebooks/25297),
+  37,590 bytes, original UTF-8 text with BOM. The header identifies romanized
+  title Kuang Ren Rih Ji, author Lu Syun, Chinese language and ebook #25297.
+  [Edition metadata](https://github.com/GITenberg/----_25297/blob/d3db2e8ff90acf5b2d0aae5db441a59382f3cd71/metadata.yaml)
+  and [repository license](https://github.com/GITenberg/----_25297/blob/d3db2e8ff90acf5b2d0aae5db441a59382f3cd71/LICENSE).
+
+Reviewed 2026-12-30 (first two editions) and 2027-01-01 (#25297). Official records
+and pinned metadata specify public domain in the USA. Repository READMEs
+identify the particular books as public domain. Checked text headers and end
+notices including the full license; no work-specific copyright restriction found. Generic license
 language alone cannot establish status. [Review data](review.json) includes
 exact byte sizes and SHA-256 digests for offline review. The app limits
 responses to 1 MiB but does not verify these digests.

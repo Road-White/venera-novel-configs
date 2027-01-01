@@ -29,6 +29,8 @@ class ClassicsTests(unittest.TestCase):
             ("books", "books", 1, "extra", "x"),
             ("pg11", "chapters", 0, "textUrl", "https://raw.githubusercontent.com/GITenberg/Alice-s-Adventures-in-Wonderland_11/main/11-0.txt"),
             ("pg25332", "chapters", 0, "title", "Chapter 1"),
+            ("pg25297", "chapters", 0, "textUrl", "https://raw.githubusercontent.com/GITenberg/----_25297/master/25297-0.txt"),
+            ("review", None, "pg25297", "sha256", "0"*64),
             ("review", None, "pg11", "license", ""),
             ("review", None, "pg25332", "rights", "worldwide"),
             ("review", None, "pg11", "bytes", 1048577),

@@ -1,13 +1,15 @@
 """Offline allow-list of manually verified editions. No remote probes."""
 import json
 
-REV = "ee04d06fc0800b8f804c67b70e600f9a2b7b92e7"
+REV = "c46e9778a500050bcc6490ae3a980451f172d15d"
 CONFIG = f"Road-White/venera-novel-configs/{REV}/classics"
 APPROVED = {
     "25332": ("----_25332", "bb14b946cfc1fa12ce93f42619a848f24ffd058e", 99976,
               "175509eb01377c94f451e5636710618096691f0b484f9db580d68be6469afd64"),
     "11": ("Alice-s-Adventures-in-Wonderland_11", "7f18748e114b994d5d9454d5793581bc0b9cf9d7", 173595,
            "49a0b2726606e1290ac03a63978fa1dd1bd38a8d805704d98265f393533ea094"),
+    "25297": ("----_25297", "d3db2e8ff90acf5b2d0aae5db441a59382f3cd71", 37590,
+              "fea89cae4009a8af747d24c33334166ed358872c65cbff1e631fb5df1a8fae82"),
 }
 
 

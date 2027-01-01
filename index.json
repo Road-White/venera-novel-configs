@@ -26,13 +26,13 @@
     {
       "key": "classics_us",
       "name": "公版经典 · US public domain · 请核实当地法律",
-      "version": "1.0.0",
-      "catalogUrl": "https://raw.githubusercontent.com/Road-White/venera-novel-configs/ee04d06fc0800b8f804c67b70e600f9a2b7b92e7/classics/books.json",
+      "version": "1.1.0",
+      "catalogUrl": "https://raw.githubusercontent.com/Road-White/venera-novel-configs/c46e9778a500050bcc6490ae3a980451f172d15d/classics/books.json",
       "format": "chapter-json",
-      "rightsUrl": "https://github.com/Road-White/venera-novel-configs/blob/ee04d06fc0800b8f804c67b70e600f9a2b7b92e7/classics/README.md",
+      "rightsUrl": "https://github.com/Road-White/venera-novel-configs/blob/c46e9778a500050bcc6490ae3a980451f172d15d/classics/README.md",
       "status": "active",
       "checkMode": "manual",
-      "lastReviewed": "2026-12-30"
+      "lastReviewed": "2027-01-01"
     }
   ]
 }
