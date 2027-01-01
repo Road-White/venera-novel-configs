@@ -22,7 +22,7 @@ public source tested by the Android release APK end-to-end test:
 https://github.com/Road-White/venera/actions/runs/52602426886/artifacts/18180482770.
 It contains only two original chapters, not a full online bookstore. Its terms
 are in the pinned upstream example README. The independent
-[US public-domain classics catalog](classics/README.md) links two fixed
+[US public-domain classics catalog](classics/README.md) links three fixed
 GITenberg editions. Review local rights before use. Each book has a single
 whole-text entry with the original license. Venera asks separately before
 loading the list, the selected table of contents and the full text.
